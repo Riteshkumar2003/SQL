@@ -1,0 +1,1 @@
+select * from customer where city in ('Los Angeles','Seattle');
